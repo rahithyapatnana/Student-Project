@@ -1,0 +1,16 @@
+#virtual environment
+env/
+venv/
+
+#Data base
+students.db
+#environment Variables
+.env
+
+#python cache
+__pycache__/
+*.pyc 
+*.pyo
+
+#VS code
+.vscode/
